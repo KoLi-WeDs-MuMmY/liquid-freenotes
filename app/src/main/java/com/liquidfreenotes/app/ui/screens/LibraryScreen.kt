@@ -606,8 +606,8 @@ private fun LibrarySidebar(
         }
 
         if (sidebarMode == 0) {
-            SidebarRow("Unfiled", unfiledCount, showUnfiled, null, onSelectUnfiled)
-            SidebarRow("Trash", trashCount, showTrash, null, onSelectTrash)
+            SidebarRow("Unfiled", unfiledCount, showUnfiled, null, onClick = onSelectUnfiled)
+            SidebarRow("Trash", trashCount, showTrash, null, onClick = onSelectTrash)
             HorizontalDivider(color = c.glassBorder)
 
             LazyColumn(verticalArrangement = Arrangement.spacedBy(2.dp)) {
