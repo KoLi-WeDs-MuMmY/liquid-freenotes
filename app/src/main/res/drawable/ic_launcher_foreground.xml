@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle inner note sheet -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:fillAlpha="0.85"
+        android:pathData="M34,26L74,26A6,6 0 0,1 80,32L80,54L28,54L28,32A6,6 0 0,1 34,26z" />
+    <!-- Liquid frosted folder front -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.28"
+        android:strokeColor="#A7F3D0"
+        android:strokeWidth="1.8"
+        android:pathData="M24,42L44,42L50,48L84,48A6,6 0 0,1 90,54L86,76A6,6 0 0,1 80,82L28,82A6,6 0 0,1 22,76L18,48A6,6 0 0,1 24,42z" />
+    <!-- Pen stroke sparkle -->
+    <path
+        android:fillColor="#ECFDF5"
+        android:pathData="M54,58L56,63L61,65L56,67L54,72L52,67L47,65L52,63z" />
+</vector>
